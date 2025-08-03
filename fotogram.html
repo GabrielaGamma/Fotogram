@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="./assets/icons/favicon.svg" type="image/x-icon">
+    <title>Fotogram</title>
+
+    <link rel="stylesheet" href="fotogram.css">
+    <link rel="stylesheet" href="./styles/standard.css">
+    <link rel="stylesheet" href="./styles/iconsImgs.css">
+
+    <script src="fotogram.js"></script>
+    <script src="./scripts/globVariables.js"></script>
+    <script src="./scripts/main.js"></script>
+    <script src="./scripts/overlay.js"></script>
+
+</head>
+
+
+<body onload="render()">
+
+    
+    <header>
+        <div class="contentHeader">
+            <img class="icLogoTxt" src="./assets/icons/Fotogram_Logo.svg" alt="Logo" onclick="render()">
+        </div>
+    </header>
+
+    <div id="content_main" class="main"></div>
+
+    <footer>
+        <div class="contentFooter">
+            <img class="icLogo" src="./assets/icons/favicon.svg" alt="Logo">
+            <p class="copy">© 2025 Gabriela S.Gamma</p>
+            <div class="icLogo"></div>
+        </div>
+    </footer>
+
+    <div id="content_overlay" class="overlay dNone" onclick="closeOverlay()"></div>
+
+
+</body>
+</html>

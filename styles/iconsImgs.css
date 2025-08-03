@@ -1,0 +1,125 @@
+
+.icLogoTxt {
+    cursor: pointer;
+    margin-top: 24px;
+    margin-bottom: 24px;
+    height: 80px;
+}
+
+.icLogo {
+    margin-top: 16px;
+    margin-bottom: 16px;
+    height: 64px;
+    width: 64px;
+}
+
+.imgCoverPhoto {
+    width: 100%;
+}
+
+.imgSelectedMiniAlbum {
+    width: calc(100% - 8px);
+    aspect-ratio: 1/1;
+    cursor: pointer;
+    filter: invert(15%);
+    border: solid 4px rgb(0,0,0,1);
+}
+
+.imgSelectedMiniAlbum:hover {
+    scale: 1.05;
+    filter: invert(0%);
+    transition: 0.8s;
+}
+
+.iconClose {
+    cursor: pointer;
+    height: 24px;
+    width: 24px;
+}
+
+.iconClose:hover {
+    scale: 1.1;
+    filter: invert(0%);
+    filter: drop-shadow(0px 0px 1px rgb(255, 255, 255, 0.7));
+    transition: 0.8s;
+}
+
+.imgCoverDialog {
+    height: 110px;
+}
+
+.imgCurrPhoto {
+    width: 80%;
+    aspect-ratio: 1/1;
+    margin-top: 16px;
+    border: solid 4px rgb(0, 0, 0, 1);
+}
+
+.iconArrow {
+    cursor: pointer;
+    height: 48px;
+}
+
+.iconArrow:hover {
+    scale: 1.1;
+    filter: invert(0%);
+    filter: drop-shadow(0px 0px 2px rgb(255, 255, 255, 0.8));
+    transition: 0.5s;
+}
+
+@media (max-width: 1510px) or (max-height: 1050px) {
+    .icLogoTxt {
+        margin-top: 20px;
+        margin-bottom: 20px;
+        height: 72px;
+    }
+    .icLogo {
+        height: 56px;
+        width: 56px;
+    }
+}
+
+@media (max-width: 1280px) or (max-height: 980px) {
+    .icLogoTxt {
+        height: 64px;
+    }
+    .icLogo {
+        height: 48px;
+        width: 48px;
+    }
+}
+
+@media (max-width: 870px) or (max-height: 850px) {
+    .icLogoTxt {
+        height: 56px;
+    }
+    .icLogo {
+        height: 40px;
+        width: 40px;
+        margin-top: 12px;
+        margin-bottom: 12px;
+    }
+    .imgCoverDialog {
+        height: 90px;
+    }
+}
+
+@media (max-width: 730px) {
+    .icLogoTxt {
+        height: 48px;
+        margin-top: 16px;
+        margin-bottom: 16px;
+    }
+    .icLogo {
+        display: none;
+    }
+    .iconArrow {
+        height: 42px;
+    }
+}
+
+@media(max-width: 420px) {
+   .iconArrow {
+        height: 34px;
+    }
+}

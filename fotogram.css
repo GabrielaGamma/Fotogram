@@ -1,0 +1,439 @@
+
+header {
+    background-color: rgb(60, 60, 60, 1);
+    box-shadow: inset 0px -1px 2px 0px rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.contentHeader {
+    padding-right: 120px;
+    padding-left: 120px;
+    width: 100%;
+    min-width: 240px;
+    max-width: 1600px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.main {
+    background-color: rgb(140, 140, 140, 1);
+    flex-grow: 1;
+    display: flex;
+    justify-content: center;
+    align-content: center;
+}
+
+.contentMain {
+    height: 100%;
+    padding-right: 120px;
+    padding-left: 120px;
+    min-width: 240px;
+    max-width: 1600px;
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    justify-content: center;
+}
+
+.titleMain {
+    margin-bottom: 56px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.myPersonalAlbums {
+    margin-bottom: 16px;
+    display: flex;
+    justify-content: center;
+    align-items: space-between;
+}
+
+.prevMiniAlbums {
+    width: 55.25%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.prevAlbumTxt {
+    margin-bottom: 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.showMiniAlbums {
+    width: 100%;
+    aspect-ratio: 17/11;
+    display: flex;
+}
+
+.coverMiniAlbum {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-content: space-between;
+}
+
+.linkToJump {
+    width: 29.41176%;
+    aspect-ratio: 1/1;  
+    cursor: pointer;
+    filter: invert(20%);
+    border: solid 3px rgb(0,0,0,1);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.linkToJump:hover {
+    scale: 1.05;
+    filter: invert(2%);
+    transition: 0.8s;
+}
+
+.sepLine {
+    width: 9%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.line {
+    width: 3px;
+    height: 100%;
+    background-color: rgb(0, 0, 0, 1);
+}
+
+.selectedAlbum {
+    width: 35.75%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.selectedAlbumTxt {
+    margin-bottom: 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.selectedMiniAlbum {
+    width: 100%;
+    aspect-ratio: 1/1;
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-end;
+}
+
+footer {
+    background-color: rgb(60, 60, 60, 1);
+    box-shadow: inset 0px 1px 2px 0px rgba(0, 0, 0, 0.8);
+    position: sticky;
+    bottom: 0;   
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.contentFooter {
+    padding-right: 120px;
+    padding-left: 120px;
+    width: 100%;
+    min-width: 240px;
+    max-width: 1600px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.copy {
+    color: white;
+    font-size: 16px;
+}
+
+.overlay {
+    z-index: 1;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(102,160,209, 0.6); /* For browsers that do not support gradients. COLOR BLUE*/
+    background-image: linear-gradient(to bottom right,  rgb(212,237,119,0.8), rgb(247,138,76,0.8),
+                    rgb(255,211,49,0.8), rgb(160,240,253,0.8),rgb(102,160,209,0.8), rgb(135,50,248,0.8),
+                    rgb(203,74,116,0.8), rgb(246,78,133,0.8));
+    display: flex;
+    justify-content: center;
+    align-content: center;
+}
+
+.contentOverlay {
+    margin-right: 120px;
+    margin-left: 120px;
+    min-width: 240px;
+    max-width: 1440px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.dialog {
+    min-width: 280px;
+    max-width: 880px;
+    border: solid 5px rgba(0, 0, 0, 1);
+    border-radius: 16px;
+    background-image: linear-gradient(to bottom right,  rgb(212,237,119,1), rgb(247,138,76,1),
+                    rgb(255,211,49,1), rgb(160,240,253, 1),rgb(102,160,209, 1), rgb(135,50,248, 1),
+                    rgb(203,74,116,1), rgb(246,78,133,1));
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    justify-content: center;
+}
+
+.close {
+    margin: 16px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.contentFullAlbum {
+    margin: 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.currAlbum {
+    margin-bottom: 16px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.spaceBar {
+    width: 24px;
+    height: 100%;
+}
+
+.currFullAlbum {
+    width: 100%;
+    max-width: 500px;
+    margin-top: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.moveCounter {
+    margin-top: 24px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.counterDisplay {
+    margin-right: 40px;
+    margin-left: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+@media (max-width: 1510px) or (max-height: 1050px) {
+    .contentHeader {
+        padding-right: 100px;
+        padding-left: 100px;
+        max-width: 1350px;
+    }
+    .contentMain {
+        padding-right: 100px;
+        padding-left: 100px;
+        max-width: 1350px;
+    }
+    .titleMain {
+        margin-bottom: 48px;
+    }
+    .contentFooter {
+        padding-right: 100px;
+        padding-left: 100px;
+        max-width: 1350px;
+    }
+    .contentOverlay {
+        margin-right: 100px;
+        margin-left: 100px;
+    }
+}
+
+@media (max-width: 1280px) or (max-height: 980px) {
+    .contentHeader {
+        padding-right: 80px;
+        padding-left: 80px;
+        max-width: 1120px;
+    }
+    .contentMain {
+        padding-right: 80px;
+        padding-left: 80px;
+        max-width: 1120px;
+    }
+    .titleMain {
+        margin-bottom: 40px;
+    }
+    .contentFooter {
+        padding-right: 80px;
+        padding-left: 80px;
+        max-width: 1120px;
+    }
+    .contentOverlay {
+        margin-right: 80px;
+        margin-left: 80px;
+    }   
+}
+
+@media (max-width: 870px) or (max-height: 850px) {
+    .contentHeader {
+        padding-right: 40px;
+        padding-left: 40px;
+        max-width: 790px;
+    }
+    .contentMain {
+        padding-right: 40px;
+        padding-left: 40px;
+        max-width: 790px;
+    }
+    .contentFooter {
+        padding-right: 40px;
+        padding-left: 40px;
+        max-width: 790px;
+    }
+    .contentOverlay {
+        margin-right: 40px;
+        margin-left: 40px;
+    }
+}
+
+@media (max-width: 730px) {
+    .contentHeader {
+        padding-right: 20px;
+        padding-left: 20px;
+        max-width: 660px;
+        justify-content: center;
+    }
+    .contentMain {
+        padding-right: 20px;
+        padding-left: 20px;
+        max-width: 660px;
+    }
+    .titleMain {
+        margin-top: 40px;
+    }
+    .myPersonalAlbums {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-between;
+    }
+    .prevMiniAlbums {
+        width: 80%;
+        margin-bottom: 40px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-between;
+    }
+    .sepLine {
+        width: 100%;
+    }
+    .line {
+        height: 2px;
+        width: 85%;
+    }
+    .selectedAlbum {
+        width: 68.75%;
+        margin-top: 40px;
+        margin-bottom: 40px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-between;
+    }
+    footer {
+        position: relative;
+    }
+    .contentFooter {
+        padding-right: 20px;
+        padding-left: 20px;
+        max-width: 660px;
+        justify-content: center;
+    }
+    .copy {
+        margin-top: 12px;
+        margin-bottom: 12px;
+    }
+    .counterDisplay {
+        margin-right: 32px;
+        margin-left: 32px;
+    }
+}
+
+@media(max-width: 570px) {
+    .currAlbum {
+        margin-bottom: 16px;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+    }
+    .spaceBar {
+        height: 24px;
+        width: 100%;
+    }
+    .counterDisplay {
+        margin-right: 28px;
+        margin-left: 28px;
+    }
+}
+
+@media(max-width: 500px) {
+    .showMiniAlbums {
+        aspect-ratio: 11/17;
+    }
+    .linkToJump {
+        width: 45.45455%;
+    }
+    .counterDisplay {
+        margin-right: 26px;
+        margin-left: 26px;
+    }
+}
+
+@media(max-width: 400px) {
+    .showMiniAlbums {
+        aspect-ratio: 4/21;
+    }
+    .linkToJump {
+        width: 80%;
+        margin-left: 10%;
+        margin-right: 10%;
+    }
+}
